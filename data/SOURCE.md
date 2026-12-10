@@ -26,7 +26,7 @@ reference library:
 
 - **제주 방문관광객 실태조사 (2025)** — `jeju_*_business`, `jeju_*_visitor`
   profiles. Source: 제주특별자치도·제주관광공사(2026), 통계청 승인 제218007호.
-  PDF (분석편/통계편) at `20260704_이슈브리프_제주포럼경제효과/99.Reference/외부문헌/02_제주도_제주관광공사/`.
+  PDF (분석편/통계편) is kept in the project archive (not in this repo).
   **Verified against source 2026-07-21** — see each profile's SOURCE.md.
 - **2016 MICE 산업 경제적 파급효과 분석** — `jeju_*_mice_kto2016` profiles.
   Source: 한국관광공사(2018), 표 부록-3 제주 Convention. PDF at the same

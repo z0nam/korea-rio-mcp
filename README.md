@@ -7,7 +7,7 @@ Computes production / value-added / employment induced effects (split in-region 
 out-of-region) for an economic event in any Korean region, using Bank of Korea
 regional input-output tables. Works with Claude Code, Codex, and Gemini CLI over stdio.
 
-Generalized from the 26p17 Seogwipo festival impact study; the Jeju 2020 table ships
+Generalized from the 26p17 Seogwipo festival impact study (Jeju Research Institute, 2026, published; "26p17" is its project code); the Jeju 2020 table ships
 as a validated golden case.
 
 > 🔰 New to this / not an AI power user? Start with the beginner walkthrough:

@@ -5,3 +5,6 @@ __pycache__/
 build/
 dist/
 .venv/
+
+# 내부 작업 메모(비공개, 사본은 ../korea-rio-mcp-private/)
+STATUS.md
